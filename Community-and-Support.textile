@@ -1,0 +1,5 @@
+If you have questions, comments, or want to connect with other users of the TreeMap component, please check out the official mailing list on Google Groups:
+
+"flextreemap mailing list":http://groups.google.com/group/flextreemap
+
+Please Note: The list is moderated, and your first post may need to be approved before it appears.
