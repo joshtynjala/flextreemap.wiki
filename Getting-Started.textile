@@ -1,0 +1,81 @@
+A quick-start tutorial for flextreemap.
+
+h2. Add the SWC to your Flash Builder project
+
+In most cases, making the components available in your project is done in two easy steps:
+
+ # "Download":http://github.com/joshtynjala/flextreemap/downloads the latest version of the library and extract the ZIP file somewhere on your hard drive.
+ # Copy the file @flextreemap.swc@ to the @libs@ folder in your project directory.
+
+However, if you want to keep the the SWC file in another location so that it may be shared among your projects, please follow the instructions from the Flash Builder documentation, "Using SWC files in your projects":http://help.adobe.com/en_US/flashbuilder/using/WS6f97d7caa66ef6eb1e63e3d11b6c4d0d21-7fe6.html#WS6f97d7caa66ef6eb1e63e3d11b6c4d0d21-7f7a.
+
+h3. Important Note
+
+flextreemap requires Flex SDK 3.5 or higher.
+
+h2. Create your first TreeMap in MXML
+
+With a trivial amount of MXML, you can create a TreeMap and populate it with XML data.
+
+!http://www.flextoolbox.com/components/treemap/2/images/GettingStarted.png!
+
+"View Example":http://www.flextoolbox.com/components/treemap/2/examples/GettingStarted/GettingStarted.html
+
+First, we need to add the proper namespace to our MXML file so that we can access the TreeMap class from the SWC. Josh Tynjala's open source Flex projects generally use the flextoolbox.com domain in the MXML namespace and ActionScript packages. For Halo-style components, the namespace is @http://www.flextoolbox.com/2006/mxml@ as you can see below:
+
+<pre>
+<code>
+<?xml version="1.0" encoding="utf-8"?>
+<mx:Application xmlns:mx="http://www.adobe.com/2006/mxml"
+        xmlns:flextoolbox="http://www.flextoolbox.com/2006/mxml"
+        layout="absolute">
+
+</mx:Application>
+</code>
+</pre>
+
+By design, TreeMap works a lot like the standard Flex Tree component. TreeMap supports the same data formats, such as XML, and both a Tree and a TreeMap can share a common data provider. Before we create our first TreeMap in the application, let's define some XML data that we can display in the component.
+
+The official "Flex Quick Starts":http://www.adobe.com/devnet/flex/quickstarts/index.html from Adobe offer a good starting point. Let's use the following data provider similar to the one defined in the "Working with Tree controls":http://www.adobe.com/devnet/flex/quickstarts/working_with_tree_controls.html quick start:
+
+<pre>
+<code>
+<mx:XMLListCollection id="MailBox">
+        <mx:XMLList>
+                <node label="Mail">
+                        <node label="Inbox" data="40">
+                                <node label="Clients" data="31"/>
+                                <node label="Personal Folder">
+                                        <node label="Open Source Projects" data="18"/>  
+                                        <node label="Fan Mail" data="8" />
+                                </node>
+
+                                <node label="Mailing Lists">
+                                        <node label="flexcoders" data="30"/>
+                                        <node label="flexcomponents" data="20"/>
+                                </node>
+                                <node label="Unsorted" data="50"/>
+                        </node>
+
+                        <node label="Sent" data="35"/>
+                        <node label="Trash" data="23"/>
+                </node>
+        </mx:XMLList>
+</mx:XMLListCollection>
+</code>
+</pre>
+
+We have an XMLListCollection that contains an XMLList with nodes nested over multiple levels. The @@data@ attribute in each node is especially useful for a TreeMap component because it can be used as the "weight" value for the TreeMap's items. Just like Tree, we can use the @@label@ attribute to display some text for each item.
+
+Now we have a data provider, so let's create our first TreeMap.
+
+<pre>
+<code>
+<flextoolbox:TreeMap top="10" horizontalCenter="0" width="400" height="300"
+        dataProvider="{MailBox}" labelField="@label" weightField="@data"/>
+</code>
+</pre>
+
+Notice that TreeMap uses the @labelField@ property to display some text in each item renderer. Setting the @weightField@ property allows the TreeMap to calculate the dimensions of the item renderers from the data provider, and we immediately see the power of this visualization.
+
+For more information about the properties, methods, events, and styles offered by TreeMap, please read the "flextreemap API Documentation":http://www.flextoolbox.com/components/treemap/2/documentation/ and check out the other examples in the "zip package":http://github.com/joshtynjala/flextreemap/downloads. If you have questions or need additional help of any sort, please send a message to the "flextreemap group":http://groups.google.com/group/flextreemap.
