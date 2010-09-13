@@ -1,4 +1,6 @@
-If you have questions, comments, or want to connect with other users of the TreeMap component, please check out the official mailing list on Google Groups:
+Please be sure to check out the "flextreemap API documentation":http://www.flextoolbox.com/components/treemap/2/documentation/ for version 2.x of the component.
+
+If you have questions, comments, or if you want to connect with other users of the TreeMap component, please check out the official mailing list on Google Groups:
 
 "flextreemap mailing list":http://groups.google.com/group/flextreemap
 
