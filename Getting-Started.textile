@@ -36,7 +36,7 @@ First, we need to add the proper namespace to our MXML file so that we can acces
 
 By design, TreeMap works a lot like the standard Flex Tree component. TreeMap supports the same data formats, such as XML, and both a Tree and a TreeMap can share a common data provider. Before we create our first TreeMap in the application, let's define some XML data that we can display in the component.
 
-The official [[Flex Quick Starts|http://www.adobe.com/devnet/flex/quickstarts/index.html]] from Adobe offer a good starting point. Let's use the following data provider similar to the one defined in the [[Working with Tree controls||http://www.adobe.com/devnet/flex/quickstarts/working_with_tree_controls.html]] quick start:
+The official [[Flex Quick Starts|http://www.adobe.com/devnet/flex/quickstarts/index.html]] from Adobe offer a good starting point. Let's use the following data provider similar to the one defined in the [[Working with Tree controls|http://www.adobe.com/devnet/flex/quickstarts/working_with_tree_controls.html]] quick start:
 
 <pre>
 <code>
