@@ -13,3 +13,13 @@ bc. <!-- a peek at some of the code used to create the example above -->
 	colorFunction="{itemToColor}"/>
 
 The TreeMap component handles data providers much like the standard Flex Tree component. Simple XML and Object structures are understood by default, but advanced data descriptors may be used to display any sort of hierarchical data (or even to re-categorize flat lists!). Custom node and branch renderers can add useful new functionality. Styles and skins allow you to customize the look and feel of the component to fit into any application.
+
+h2. Documentation
+
+  * [[flextreemap ActionScript 3.0 Class Reference|http://www.flextoolbox.com/components/treemap/2/documentation/]]
+  * [[Getting Started|https://github.com/joshtynjala/flextreemap/wiki/Getting-Started]]
+
+h2. Examples
+
+  * [[Introduction to TreeMap|http://www.flextoolbox.com/components/treemap/2/examples/IntroToTreeMap/IntroToTreeMap.html]] ([[Source Code|https://github.com/joshtynjala/flextreemap/tree/master/examples/IntroToTreeMap/]])
+  * [[TreeMap Layouts|http://www.flextoolbox.com/components/treemap/2/examples/LayoutModes/LayoutModes.html]] ([[Source Code|https://github.com/joshtynjala/flextreemap/tree/master/examples/LayoutModes/]])
