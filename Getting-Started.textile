@@ -4,7 +4,7 @@ h2. Add the SWC to your Flash Builder project
 
 In most cases, making the components available in your project is done in two easy steps:
 
- # [[Download|http://github.com/joshtynjala/flextreemap/downloads]] the latest version of the library and extract the ZIP file somewhere on your hard drive.
+ # [[Download|http://github.com/joshtynjala/flextreemap/releases]] the latest version of the library and extract the ZIP file somewhere on your hard drive.
  # Copy the file @flextreemap.swc@ to the @libs@ folder in your project directory.
 
 However, if you want to keep the the SWC file in another location so that it may be shared among your projects, please follow the instructions from the Flash Builder documentation, [[Using SWC files in your projects|http://help.adobe.com/en_US/flashbuilder/using/WS6f97d7caa66ef6eb1e63e3d11b6c4d0d21-7fe6.html#WS6f97d7caa66ef6eb1e63e3d11b6c4d0d21-7f7a]].
@@ -17,9 +17,7 @@ h2. Create your first TreeMap in MXML
 
 With a trivial amount of MXML, you can create a TreeMap and populate it with XML data.
 
-!http://www.flextoolbox.com/components/treemap/2/images/GettingStarted.png!
-
-[[View Example|http://www.flextoolbox.com/components/treemap/2/examples/GettingStarted/GettingStarted.html]] ([[Source Code|https://github.com/joshtynjala/flextreemap/tree/master/examples/GettingStarted/]])
+[[Source Code|https://github.com/joshtynjala/flextreemap/tree/master/examples/GettingStarted/]]
 
 First, we need to add the proper namespace to our MXML file so that we can access the TreeMap class from the SWC. Josh Tynjala's open source Flex projects generally use the flextoolbox.com domain in the MXML namespace and ActionScript packages. For Halo-style components, the namespace is @http://www.flextoolbox.com/2006/mxml@ as you can see below:
 
@@ -78,4 +76,4 @@ Now we have a data provider, so let's create our first TreeMap.
 
 Notice that TreeMap uses the @labelField@ property to display some text in each item renderer. Setting the @weightField@ property allows the TreeMap to calculate the dimensions of the item renderers from the data provider, and we immediately see the power of this visualization.
 
-For more information about the properties, methods, events, and styles offered by TreeMap, please read the [[flextreemap API reference|http://www.flextoolbox.com/components/treemap/2/documentation/]] and check out the other examples in the downloadable [[zip package|http://github.com/joshtynjala/flextreemap/downloads]]. If you have questions or need additional help of any sort, please send a message to the [[flextreemap group|http://groups.google.com/group/flextreemap]].
+Check out the other examples in the downloadable [[zip package|http://github.com/joshtynjala/flextreemap/releases]].
