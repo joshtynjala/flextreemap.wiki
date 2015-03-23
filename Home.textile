@@ -1,11 +1,6 @@
 A treemap displays hierarchical data in a truly fascinating way. Using a limited rectangular space, a series of nodes display relationships between items through visible properties such as size and color. Furthermore, by structuring your data into categories, you can discover similar relationships on multiple levels and navigate your data in a way that you previously hadn't imagined.
 
-!http://www.flextoolbox.com/components/treemap/2/images/IntroToTreeMap.png!:http://www.flextoolbox.com/components/treemap/2/examples/IntroToTreeMap/IntroToTreeMap.html
-
-"View Example":http://www.flextoolbox.com/components/treemap/2/examples/IntroToTreeMap/IntroToTreeMap.html
-
-bc. <!-- a peek at some of the code used to create the example above -->
-<toolbox:TreeMap id="treemap" width="500" height="400" 
+bc. <toolbox:TreeMap id="treemap" width="500" height="400" 
 	selectable="true" leafStyleName="treeMapLeaf"
 	dataProvider="{indexData}"
 	labelField="@name" branchLabelField="@source" weightField="@value"
@@ -16,10 +11,9 @@ The TreeMap component handles data providers much like the standard Flex Tree co
 
 h2. Documentation
 
-  * [[flextreemap ActionScript 3.0 Class Reference|http://www.flextoolbox.com/components/treemap/2/documentation/]]
   * [[Getting Started|https://github.com/joshtynjala/flextreemap/wiki/Getting-Started]]
 
 h2. Examples
 
-  * [[Introduction to TreeMap|http://www.flextoolbox.com/components/treemap/2/examples/IntroToTreeMap/IntroToTreeMap.html]] ([[Source Code|https://github.com/joshtynjala/flextreemap/tree/master/examples/IntroToTreeMap/]])
-  * [[TreeMap Layouts|http://www.flextoolbox.com/components/treemap/2/examples/LayoutModes/LayoutModes.html]] ([[Source Code|https://github.com/joshtynjala/flextreemap/tree/master/examples/LayoutModes/]])
+  * [[Introduction to TreeMap|ttps://github.com/joshtynjala/flextreemap/tree/master/examples/IntroToTreeMap/]])
+  * [[TreeMap Layouts|https://github.com/joshtynjala/flextreemap/tree/master/examples/LayoutModes/]])
